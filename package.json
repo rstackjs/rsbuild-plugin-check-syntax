@@ -38,11 +38,11 @@
     "source-map": "^0.8.0"
   },
   "devDependencies": {
-    "@rsbuild/core": "2.3.2",
-    "@rspack/cli": "^2.3.2",
-    "@rspack/core": "^2.3.2",
+    "@rsbuild/core": "2.3.6",
+    "@rspack/cli": "^2.3.4",
+    "@rspack/core": "^2.3.4",
     "@rstackjs/test-utils": "^1.0.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "rslog": "^2.3.0",
     "rstack": "^0.9.5",
     "strip-ansi": "^7.2.0",
@@ -56,7 +56,7 @@
       "optional": true
     }
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.23.0",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
